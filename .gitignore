@@ -1,0 +1,5 @@
+# dsjv-1592c8
+node_modules/
+*.user
+*.log
+obj/
